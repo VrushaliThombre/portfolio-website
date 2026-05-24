@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <h2 class="logo">My Portfolio</h2>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+<section id="about" class="section about-section">
+    <h2>About Me</h2>
+    <div class="about-container">
+        <div class="about-image">
+            <img src="images/profile.jpg" alt="Profile Photo">
+        </div>
+
+        <div class="about-content">
+        <h3>Hello! I'm Vrushali</h3>
+        <p>
+            I am a passionate <strong>Web Developer</strong> and<strong> AI Enthusiast</strong>
+            who loves building responsive and creative websites.
+        </p>
+        <p>
+            I enjoy learning new technologies and transforming
+            ideas into real-world digital experiences.
+            My goal is to create websites that are modern,
+            user-friendly, and visually attractive.
+        </p>
+        <div class="about-buttons">
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#Contact" class="btn btn-outline">Contact Me</a>
+        </div>
+    </div>
+</div>
+</section>
+<section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <img src="images/portflio.png" alt="portfolio">
+            <h3>Portfolio Website</h3>
+            <p>Responsive personal portfolio using HTML, CSS, JS</p>
+        </div>
+         <div class="card">
+            <img src="images/weather.jpg" alt="weather">
+            <h3>Weather App</h3>
+            <p>Weather forecasting app using API integration</p>
+        </div>
+         <div class="card">
+            <img src="images/todo.png" alt="todo">
+            <h3>To-Do App</h3>
+            <p>Task management web app with local storage</p>
+        </div>
+    </div>
+</section>
+<section id="Contact" class="section">
+    <h2>Contact Me</h2>
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+<section id="skills" class="section">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <button class="skills-btn" onclick="showSkill('HTML')">
+            HTML5
+        </button>
+        <button class="skills-btn" onclick="showSkill('CSS')">
+            CSS3
+        </button>
+        <button class="skills-btn" onclick="showSkill('JavaScript')">
+            JavaScript
+        </button>
+        <button class="skills-btn" onclick="showSkill('React')">
+            React
+        </button>
+    </div>
+    <div id="skill-info">
+        Click a skill to learn more
+    </div>
+</section>
+<script src="script.js"></script>
+<footer>
+    <p>© 2026 My Portfolio | Designed by Vrushali</p>
+</footer>
+
+</body>
+</html>
